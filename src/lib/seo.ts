@@ -6,7 +6,7 @@ export const SITE_ORIGIN =
 
 export const SHARE_BASE_URL = "https://raad-and-barq.netlify.app";
 
-export const OG_PREVIEW_PATH = "/images/og-preview.png";
+export const OG_PREVIEW_PATH = "/images/og-raad-barq-dark.png";
 
 export const OG_PREVIEW_URL = `${SHARE_BASE_URL}${OG_PREVIEW_PATH}`;
 
