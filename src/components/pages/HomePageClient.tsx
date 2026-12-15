@@ -69,7 +69,7 @@ export function HomePageClient() {
           Dubai • Sharjah • Abu Dhabi • Ajman • All Over UAE
         </span>
       </div>
-      <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-3">
         <div className="rounded-xl border border-[#18232E]/12 bg-surface p-4 transition-all duration-200 hover:border-gold">
           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-gold-hover">
             <Phone className="h-3.5 w-3.5" aria-hidden="true" />
@@ -89,25 +89,9 @@ export function HomePageClient() {
               className="inline-flex items-center gap-1.5 font-semibold text-[#15803D] hover:text-navy"
             >
               <WhatsAppIcon className="h-3.5 w-3.5" />
-              <span>WhatsApp Direct</span>
+              <span>WhatsApp</span>
             </a>
           </div>
-        </div>
-
-        <div className="rounded-xl border border-[#18232E]/12 bg-surface p-4 transition-all duration-200 hover:border-gold">
-          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-gold-hover">
-            <Phone className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>{ui.contactPage.emailsTitle}</span>
-          </div>
-          <a
-            href={SITE_INFO.secondaryPhoneHref}
-            className="mt-1.5 block font-heading text-xl font-bold text-ink hover:text-navy"
-          >
-            {SITE_INFO.secondaryPhoneDisplay}
-          </a>
-          <p className="mt-1 text-xs text-ink-muted">
-            On-call &amp; dispatch desk
-          </p>
         </div>
 
         <div className="rounded-xl border border-[#18232E]/12 bg-surface p-4">
@@ -183,38 +167,27 @@ export function HomePageClient() {
           />
         </div>
 
-        <div className="relative mx-auto max-w-7xl px-4 pb-8 pt-6 sm:px-6 sm:pb-10 sm:pt-7 lg:px-8 lg:pb-11 lg:pt-8">
+        <div className="relative mx-auto max-w-7xl px-4 pb-5 pt-4 sm:px-6 sm:pb-6 sm:pt-5 lg:px-8 lg:pb-6 lg:pt-5">
           <div className="max-w-xl text-left lg:max-w-[33.5rem] xl:max-w-[35.5rem]">
-            <div className="hero-enter-1 flex flex-wrap items-center gap-2.5">
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#B89B67]/60 bg-white px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-navy shadow-2xs">
+            <div className="hero-enter-1 flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#B89B67]/60 bg-white px-3 py-0.5 text-[11px] font-bold uppercase tracking-wider text-navy shadow-2xs">
                 <ShieldCheck className="h-3.5 w-3.5 text-gold-hover" aria-hidden="true" />
                 DUBAI &amp; ALL OVER UAE • PARTITION, FIT-OUT &amp; TECHNICAL WORKS
               </span>
             </div>
 
-            <h1 className="hero-enter-2 mt-3 text-balance font-heading text-[34px] leading-[1.15] tracking-[-0.015em] text-[#18232E] sm:text-[42px] sm:leading-[1.14] lg:text-[48px] lg:leading-[1.13] xl:text-[50px]">
+            <h1 className="hero-enter-2 mt-2 text-balance font-heading text-[30px] leading-[1.14] tracking-[-0.015em] text-[#18232E] sm:text-[38px] sm:leading-[1.13] lg:text-[42px] lg:leading-[1.12] xl:text-[44px]">
               {ui.home.heroTitle}
             </h1>
 
-            <p className="hero-enter-3 mt-3 max-w-xl text-[15px] leading-[1.6] text-[#384452] sm:text-base sm:leading-[1.6]">
+            <p className="hero-enter-3 mt-2 max-w-xl text-[14.5px] leading-[1.52] text-[#384452] sm:text-[15px] sm:leading-[1.52]">
               {ui.home.heroSubtitle}
             </p>
 
-            <div className="hero-enter-4 mt-4.5 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center">
-              <a
-                href={buildWhatsAppHref(
-                  `Hello ${SITE_INFO.name}, I would like a fast estimate for partitions, loft beds, door fit-outs, or maintenance work in Dubai / UAE.`
-                )}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-[44px] items-center justify-center gap-2 whitespace-nowrap rounded-md bg-[#169C46] px-5 py-2.5 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#127D38] active:scale-[0.98] sm:text-[15px]"
-              >
-                <WhatsAppIcon className="h-4 w-4 shrink-0" />
-                <span>{ui.home.heroPrimaryCta}</span>
-              </a>
+            <div className="hero-enter-4 mt-3.5 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center">
               <a
                 href={SITE_INFO.phoneHref}
-                className="inline-flex min-h-[44px] items-center justify-center gap-2 whitespace-nowrap rounded-md border border-[#18232E] bg-[#18232E] px-5 py-2.5 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-navy-deep active:scale-[0.98] sm:text-[15px]"
+                className="inline-flex min-h-[42px] items-center justify-center gap-2 whitespace-nowrap rounded-md border border-[#18232E] bg-[#18232E] px-5 py-2 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-navy-deep active:scale-[0.98] sm:text-[15px]"
               >
                 <Phone className="h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
                 <span>{ui.home.heroCallCta}</span>
@@ -222,15 +195,15 @@ export function HomePageClient() {
               <button
                 type="button"
                 onClick={() => scrollToSection("projects")}
-                className="group inline-flex min-h-[44px] items-center justify-center gap-2 whitespace-nowrap rounded-md border border-[#18232E]/15 bg-white px-4 py-2.5 text-sm font-semibold text-[#18232E] shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:border-gold active:scale-[0.98] sm:text-[15px]"
+                className="group inline-flex min-h-[42px] items-center justify-center gap-2 whitespace-nowrap rounded-md border border-[#18232E]/15 bg-white px-4 py-2 text-sm font-semibold text-[#18232E] shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:border-gold active:scale-[0.98] sm:text-[15px]"
               >
                 <span>{ui.home.showcaseBtn}</span>
                 <ArrowRight className="h-4 w-4 shrink-0 text-gold-hover transition-transform duration-200 md:group-hover:translate-x-[3px]" aria-hidden="true" />
               </button>
             </div>
 
-            <div className="hero-enter-5 mt-4 space-y-2 border-t border-[#18232E]/12 pt-3">
-              <div className="flex flex-wrap items-center gap-2">
+            <div className="hero-enter-5 mt-3 space-y-1.5 border-t border-[#18232E]/12 pt-2.5">
+              <div className="flex flex-wrap items-center gap-1.5">
                 {[
                   "No-Drill Partition Specialists",
                   "22+ Technical & Fit-Out Works",
@@ -238,21 +211,21 @@ export function HomePageClient() {
                 ].map((chip) => (
                   <span
                     key={chip}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-[#18232E]/14 bg-white/95 px-3 py-1 text-xs font-semibold leading-snug text-[#18232E] shadow-2xs"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-[#18232E]/14 bg-white/95 px-2.5 py-0.5 text-[11.5px] font-semibold leading-snug text-[#18232E] shadow-2xs"
                   >
-                    <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-gold-hover" aria-hidden="true" />
+                    <CheckCircle2 className="h-3 w-3 shrink-0 text-gold-hover" aria-hidden="true" />
                     <span>{chip}</span>
                   </span>
                 ))}
               </div>
-              <p className="text-[13px] font-semibold leading-normal text-[#384452]">
+              <p className="text-[12.5px] font-semibold leading-normal text-[#384452]">
                 Fast WhatsApp Photo/Video Estimates &bull; Damage-Free Tile &amp; Wall Care
               </p>
             </div>
           </div>
 
           {/* Mobile & small tablet clean uncropped Hero image below copy so copy never overlaps */}
-          <div className="hero-enter-media mt-7 aspect-[16/10] w-full overflow-hidden rounded-2xl border border-[#18232E]/12 shadow-md md:hidden">
+          <div className="hero-enter-media mt-5 aspect-[16/10] w-full overflow-hidden rounded-2xl border border-[#18232E]/12 shadow-md md:hidden">
             <ManagedMediaImage
               image={SITE_MEDIA.hero}
               priority
@@ -262,7 +235,7 @@ export function HomePageClient() {
           </div>
 
           {/* Client Value Proposition Strip */}
-          <div className="mt-7 grid grid-cols-1 gap-4 rounded-2xl border border-[#18232E]/12 bg-white p-5 shadow-md sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-4 grid grid-cols-1 gap-3.5 rounded-2xl border border-[#18232E]/12 bg-white p-3.5 shadow-md sm:grid-cols-2 sm:p-4 lg:grid-cols-4">
             {trustHighlights.map((item, idx) => {
               const Icon = VALUE_CARD_ICONS[idx % VALUE_CARD_ICONS.length];
               const isWhatsAppCard = idx === 1;
@@ -271,26 +244,26 @@ export function HomePageClient() {
                   key={item.label}
                   direction="up"
                   delay={idx * 0.07}
-                  className="flex flex-col border-l-2 border-gold/80 pl-4 transition-colors duration-200 hover:border-navy"
+                  className="flex flex-col border-l-2 border-gold/80 pl-3.5 transition-colors duration-200 hover:border-navy"
                 >
                   <div className="flex items-center gap-2">
                     <span
-                      className={`inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md ${
+                      className={`inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-md ${
                         isWhatsAppCard
                           ? "bg-[#169C46]/12 text-[#15803D]"
                           : "bg-navy/6 text-gold-hover"
                       }`}
                     >
-                      <Icon className="h-3.5 w-3.5" aria-hidden="true" />
+                      <Icon className="h-3 w-3" aria-hidden="true" />
                     </span>
-                    <p className="text-xs font-bold uppercase tracking-wider text-gold-hover">
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-gold-hover">
                       {item.label}
                     </p>
                   </div>
-                  <p className="mt-1.5 font-heading text-[20px] leading-[1.22] text-ink sm:text-[21px]">
+                  <p className="mt-1 font-heading text-[17px] leading-[1.2] text-ink sm:text-[18px]">
                     {item.value}
                   </p>
-                  <p className="mt-1.5 text-[14px] leading-[1.6] text-ink-muted">
+                  <p className="mt-1 text-[13px] leading-[1.45] text-ink-muted">
                     {item.detail}
                   </p>
                 </SectionReveal>
@@ -460,16 +433,6 @@ export function HomePageClient() {
                   </div>
                   <div>
                     <dt className="text-xs text-ink-muted">
-                      {ui.aboutPage.emailLabel}
-                    </dt>
-                    <dd className="font-semibold text-navy">
-                      <a href={SITE_INFO.secondaryPhoneHref}>
-                        {SITE_INFO.secondaryPhoneDisplay}
-                      </a>
-                    </dd>
-                  </div>
-                  <div className="sm:col-span-2">
-                    <dt className="text-xs text-ink-muted">
                       {ui.aboutPage.officeLabel} • {ui.aboutPage.hoursLabel}
                     </dt>
                     <dd className="mt-0.5 text-xs font-medium text-ink">
@@ -571,10 +534,10 @@ export function HomePageClient() {
                     </button>
                     <a
                       href={SITE_INFO.phoneHref}
-                      className="inline-flex items-center justify-center gap-2 rounded-md border border-white/25 bg-white/10 px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-gold"
+                      className="inline-flex items-center justify-center gap-2 rounded-md border border-white/25 bg-[#111922] px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-gold"
                     >
                       <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
-                      <span>{SITE_INFO.phoneDisplay}</span>
+                      <span>Call {SITE_INFO.phoneLocal}</span>
                     </a>
                   </div>
                 </div>
@@ -795,13 +758,13 @@ export function HomePageClient() {
                     className="inline-flex items-center gap-2 rounded-md bg-[#169C46] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#127D38]"
                   >
                     <WhatsAppIcon className="h-4 w-4" />
-                    <span>WhatsApp {SITE_INFO.phoneDisplay}</span>
+                    <span>WhatsApp</span>
                   </a>
                   <a
                     href={SITE_INFO.phoneHref}
-                    className="inline-flex items-center gap-2 rounded-md border border-border-warm bg-cream px-4 py-2.5 text-sm font-semibold text-ink transition-colors hover:border-gold"
+                    className="inline-flex items-center gap-2 rounded-md border border-[#18232E] bg-[#18232E] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-navy-deep"
                   >
-                    <Phone className="h-4 w-4 text-gold-hover" aria-hidden="true" />
+                    <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
                     <span>Call {SITE_INFO.phoneLocal}</span>
                   </a>
                   <button
@@ -950,7 +913,7 @@ export function HomePageClient() {
                             className="inline-flex min-h-[44px] items-center gap-2 rounded-md bg-[#169C46] px-4 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#127D38] active:scale-[0.98]"
                           >
                             <WhatsAppIcon className="h-4 w-4" />
-                            <span>WhatsApp ({area.city})</span>
+                            <span>WhatsApp</span>
                           </a>
                           <button
                             type="button"
@@ -985,10 +948,10 @@ export function HomePageClient() {
                 <div className="flex flex-wrap gap-3">
                   <a
                     href={SITE_INFO.phoneHref}
-                    className="inline-flex items-center gap-2 rounded-md bg-gold px-5 py-3 text-sm font-bold text-white hover:bg-gold-hover"
+                    className="inline-flex items-center gap-2 rounded-md border border-white/25 bg-[#111922] px-5 py-3 text-sm font-bold text-white transition-colors hover:border-gold"
                   >
-                    <Phone className="h-4 w-4" aria-hidden="true" />
-                    <span>{SITE_INFO.phoneDisplay}</span>
+                    <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
+                    <span>Call {SITE_INFO.phoneLocal}</span>
                   </a>
                   <button
                     type="button"

@@ -148,14 +148,11 @@ export const SITE_INFO = {
   logoUrl: BRAND_LOGO.src,
   leaderName: "Raad & Barq Technical Services L.L.C",
   leaderTitle: "Partition Maker & Loft Bed Type Contractor",
-  phoneDisplay: "+971 52 709 1100",
-  phoneLocal: "052 709 1100",
+  phoneDisplay: "0527091100",
+  phoneLocal: "0527091100",
   phoneInternational: "+971 52 709 1100",
   phoneHref: "tel:+971527091100",
   phoneSchema: "+971-52-709-1100",
-  secondaryPhoneDisplay: "+971 54 762 0168",
-  secondaryPhoneLocal: "054 762 0168",
-  secondaryPhoneHref: "tel:+971547620168",
   whatsappNumber: "971527091100",
   whatsappDirectUrl: "https://wa.me/971527091100",
   websiteUrl: "https://raad-and-barq-technical-services-llc.com",
@@ -1406,7 +1403,7 @@ export const SERVICES: ServiceItem[] = [
         leadAnswer:
           "We are based in Dubai and serve Dubai & All Over UAE.",
         details:
-          "WhatsApp or call +971 52 709 1100 or +971 54 762 0168 to schedule a site visit anywhere in Dubai, Sharjah, Abu Dhabi, Ajman, and neighboring Emirates.",
+          "WhatsApp or call 0527091100 to schedule a site visit anywhere in Dubai, Sharjah, Abu Dhabi, Ajman, and neighboring Emirates.",
       },
     ],
   },
@@ -1421,7 +1418,7 @@ export const PROCESS_STEPS = [
     number: "01",
     step: "01",
     title: "WhatsApp or Call for Site Visit",
-    subtitle: "+971 52 709 1100 • +971 54 762 0168",
+    subtitle: "0527091100",
     description:
       "Message us on WhatsApp or call directly. We schedule a prompt site visit anywhere in Dubai or across the UAE to measure your space and review your requirements.",
     deliverables: [
@@ -1664,7 +1661,7 @@ export const ALL_FAQS: FaqItem[] = [
     leadAnswer:
       "Yes — we maintain dedicated On-Call Specialist Trades for Plumber Work, Electrician, Painter, and Carpenter tasks across Dubai and neighboring Emirates.",
     details:
-      "Call +971 52 709 1100 or +971 54 762 0168 for same-day or next-day technician dispatch.",
+      "Call 0527091100 for same-day or next-day technician dispatch.",
   },
   {
     id: "faq-wallpaper",
@@ -1698,7 +1695,7 @@ export const ALL_FAQS: FaqItem[] = [
     category: "Quotes & Coverage",
     question: "How can I get a fast WhatsApp photo/video quote or book a UAE site visit?",
     leadAnswer:
-      "Send room photos, dimensions, or a short video via WhatsApp to +971 52 709 1100, or call +971 54 762 0168.",
+      "Send room photos, dimensions, or a short video via WhatsApp, or call 0527091100.",
     details:
       "Operating Sat–Thu 8:00 AM – 8:00 PM across Dubai, Sharjah, Abu Dhabi, Ajman, and all Emirates with free on-site assessment.",
   },

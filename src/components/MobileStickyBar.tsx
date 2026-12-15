@@ -13,10 +13,10 @@ export function MobileStickyBar() {
       <div className="mx-auto grid max-w-lg grid-cols-2 gap-2.5">
         <a
           href={SITE_INFO.phoneHref}
-          className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md border border-white/20 bg-white/10 px-3 py-2.5 text-sm font-semibold text-white transition-all duration-150 active:scale-[0.98] active:bg-white/20"
+          className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md border border-white/20 bg-[#111922] px-3 py-2.5 text-sm font-semibold text-white transition-all duration-150 active:scale-[0.98] active:bg-white/20"
         >
           <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
-          <span>{SITE_INFO.phoneLocal}</span>
+          <span>Call {SITE_INFO.phoneLocal}</span>
         </a>
         <a
           href={buildWhatsAppHref(

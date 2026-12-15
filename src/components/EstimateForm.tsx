@@ -156,8 +156,6 @@ function EstimateFormBase({
     window.open(href, "_blank", "noopener,noreferrer");
   };
 
-  const directWhatsappHref = buildEnquiryHref();
-
   const labelClass = darkSurface
     ? "block text-xs font-semibold uppercase tracking-wide text-on-dark-muted"
     : "block text-xs font-semibold uppercase tracking-wide text-ink-muted";
@@ -302,7 +300,7 @@ function EstimateFormBase({
           />
         </div>
 
-        <div className="flex flex-col gap-2.5 pt-1 sm:flex-row sm:flex-wrap sm:items-center">
+        <div className="flex flex-col gap-2.5 pt-1 sm:flex-row sm:items-center">
           <button
             type="submit"
             className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-md bg-[#169C46] px-5 py-2.5 text-sm font-bold text-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#127D38] active:scale-[0.98] sm:text-[15px]"
@@ -312,24 +310,10 @@ function EstimateFormBase({
           </button>
 
           <a
-            href={directWhatsappHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={`inline-flex min-h-[44px] items-center justify-center gap-2 whitespace-nowrap rounded-md border px-4 py-2.5 text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] ${
-              darkSurface
-                ? "border-white/25 bg-white/10 text-white hover:border-gold"
-                : "border-border-warm bg-cream text-ink hover:border-gold"
-            }`}
-          >
-            <WhatsAppIcon className="h-4 w-4 shrink-0 text-[#169C46]" />
-            <span>Direct WhatsApp</span>
-          </a>
-
-          <a
             href={SITE_INFO.phoneHref}
-            className={`inline-flex min-h-[44px] items-center justify-center gap-2 whitespace-nowrap rounded-md border px-4 py-2.5 text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] ${
+            className={`inline-flex min-h-[44px] items-center justify-center gap-2 whitespace-nowrap rounded-md border px-5 py-2.5 text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] ${
               darkSurface
-                ? "border-gold/50 bg-gold text-white hover:bg-gold-hover"
+                ? "border-white/20 bg-[#111922] text-white hover:border-gold"
                 : "border-[#18232E] bg-[#18232E] text-white hover:bg-navy-deep"
             }`}
           >

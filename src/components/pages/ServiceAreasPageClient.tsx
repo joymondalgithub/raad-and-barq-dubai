@@ -5,7 +5,6 @@ import {
   ArrowRight,
   CheckCircle2,
   Clock,
-  ExternalLink,
   MapPin,
   Phone,
   ShieldCheck,
@@ -100,13 +99,13 @@ export function ServiceAreasPageClient() {
                   className="inline-flex items-center gap-2 rounded-md bg-[#169C46] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#127D38]"
                 >
                   <WhatsAppIcon className="h-4 w-4" />
-                  <span>WhatsApp {SITE_INFO.phoneDisplay}</span>
-                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                  <span>WhatsApp</span>
                 </a>
                 <a
                   href={SITE_INFO.phoneHref}
-                  className="inline-flex items-center gap-2 rounded-md border border-border-warm bg-white px-4 py-2.5 text-sm font-semibold text-ink hover:border-gold"
+                  className="inline-flex items-center gap-2 rounded-md border border-[#18232E] bg-[#18232E] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-navy-deep"
                 >
+                  <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
                   <span>Call {SITE_INFO.phoneLocal}</span>
                 </a>
                 <Link
@@ -238,7 +237,7 @@ export function ServiceAreasPageClient() {
                     className="inline-flex items-center gap-2 rounded-md bg-[#169C46] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#127D38]"
                   >
                     <WhatsAppIcon className="h-4 w-4" />
-                    <span>WhatsApp ({area.city})</span>
+                    <span>WhatsApp</span>
                   </a>
                   <Link
                     href="/projects"
@@ -269,10 +268,10 @@ export function ServiceAreasPageClient() {
           <div className="flex flex-wrap gap-3">
             <a
               href={SITE_INFO.phoneHref}
-              className="inline-flex items-center gap-2 rounded-md bg-gold px-5 py-3 text-sm font-bold text-white hover:bg-gold-hover"
+              className="inline-flex items-center gap-2 rounded-md border border-white/25 bg-[#111922] px-5 py-3 text-sm font-bold text-white transition-colors hover:border-gold"
             >
-              <Phone className="h-4 w-4" aria-hidden="true" />
-              <span>{SITE_INFO.phoneDisplay}</span>
+              <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
+              <span>Call {SITE_INFO.phoneLocal}</span>
             </a>
             <Link
               href="/contact"

@@ -9,9 +9,10 @@ import { LanguageProvider } from "@/context/LanguageContext";
 import { WhatsAppWidget } from "@/components/WhatsAppWidget";
 import { ALL_22_SERVICES, BRAND_LOGO, SITE_INFO } from "@/data/siteData";
 import {
-  HERO_OG_IMAGE_ALT,
-  HERO_OG_IMAGE_PATH,
   HERO_OG_IMAGE_URL,
+  OG_PREVIEW_ALT,
+  OG_PREVIEW_URL,
+  SHARE_BASE_URL,
   SITE_ORIGIN,
 } from "@/lib/seo";
 
@@ -51,29 +52,30 @@ export const metadata: Metadata = {
     template: "%s | Raad & Barq",
   },
   description:
-    "Partitions, loft beds, carpentry, fit-outs, AC, plumbing, electrical, painting & flat maintenance across Dubai & UAE. Call +971 52 709 1100 / 054 762 0168.",
+    "Partitions, loft beds, carpentry, fit-outs, AC, plumbing, electrical, painting & flat maintenance across Dubai & UAE. Call 0527091100.",
   openGraph: {
     type: "website",
     locale: "en_AE",
     siteName: SITE_INFO.name,
+    url: SHARE_BASE_URL,
     title: `${SITE_INFO.name} | Partitions, Loft Beds & Maintenance — Dubai & All Over UAE`,
     description:
-      "Partitions, loft beds, carpentry, fit-outs, AC, plumbing, electrical, painting & flat maintenance across Dubai & UAE. Call +971 52 709 1100 / 054 762 0168.",
+      "Partitions, loft beds, carpentry, fit-outs, AC, plumbing, electrical, painting & flat maintenance across Dubai & UAE. Call 0527091100.",
     images: [
       {
-        url: HERO_OG_IMAGE_PATH,
-        width: 2048,
-        height: 1152,
-        alt: HERO_OG_IMAGE_ALT,
+        url: OG_PREVIEW_URL,
+        width: 1200,
+        height: 630,
+        alt: OG_PREVIEW_ALT,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_INFO.name} | Dubai & All Over UAE`,
+    title: `${SITE_INFO.name} | Partitions, Loft Beds & Maintenance — Dubai & All Over UAE`,
     description:
-      "No-drill room partitions, loft beds, carpentry, painting, AC, plumbing & CCTV across Dubai & UAE. Call +971 52 709 1100 / 054 762 0168.",
-    images: [HERO_OG_IMAGE_PATH],
+      "Partitions, loft beds, carpentry, fit-outs, AC, plumbing, electrical, painting & flat maintenance across Dubai & UAE. Call 0527091100.",
+    images: [OG_PREVIEW_URL],
   },
 };
 
@@ -98,12 +100,6 @@ const jsonLd = {
       contactType: "customer service",
       areaServed: "AE",
       availableLanguage: ["English", "Arabic"],
-    },
-    {
-      "@type": "ContactPoint",
-      telephone: "+971-54-762-0168",
-      contactType: "technical support",
-      areaServed: "AE",
     },
   ],
   address: {

@@ -77,22 +77,14 @@ export function ServiceDetailClient({ slug }: { slug: ServiceSlug }) {
               className="inline-flex items-center gap-2 rounded-md bg-[#169C46] px-5 py-3 text-sm font-bold text-white shadow-md hover:bg-[#127D38]"
             >
               <WhatsAppIcon className="h-4 w-4" />
-              <span>
-                WhatsApp for {service.shortTitle} Quote
-              </span>
+              <span>WhatsApp</span>
             </a>
             <a
               href={SITE_INFO.phoneHref}
-              className="inline-flex items-center gap-2 rounded-md border border-white/25 bg-white/10 px-5 py-3 text-sm font-semibold text-white hover:border-gold"
+              className="inline-flex items-center gap-2 rounded-md border border-white/25 bg-[#111922] px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-gold"
             >
               <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
-              <span>{SITE_INFO.phoneDisplay}</span>
-            </a>
-            <a
-              href={SITE_INFO.secondaryPhoneHref}
-              className="inline-flex items-center gap-2 rounded-md border border-white/20 bg-white/5 px-4 py-3 text-sm font-semibold text-on-dark-muted hover:border-gold hover:text-white"
-            >
-              <span>{SITE_INFO.secondaryPhoneDisplay}</span>
+              <span>Call {SITE_INFO.phoneLocal}</span>
             </a>
             <a
               href="#service-estimate"

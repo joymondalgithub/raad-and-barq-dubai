@@ -20,7 +20,7 @@ export const metadata: Metadata = buildRouteMetadata({
   absoluteTitle:
     "Raad & Barq Technical Services L.L.C | Partitions, Loft Beds & Maintenance — Dubai & All Over UAE",
   description:
-    "Partitions, loft beds, carpentry, fit-outs, AC, plumbing, electrical, painting & flat maintenance across Dubai & UAE. Call +971 52 709 1100 / 054 762 0168.",
+    "Partitions, loft beds, carpentry, fit-outs, AC, plumbing, electrical, painting & flat maintenance across Dubai & UAE. Call 0527091100.",
   path: "/",
 });
 

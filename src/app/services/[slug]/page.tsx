@@ -32,7 +32,7 @@ export async function generateMetadata({
 
   return buildRouteMetadata({
     title: `${service.title} in Dubai & UAE`,
-    description: `${service.summary} Serving Dubai & All Over UAE. WhatsApp +971 52 709 1100.`,
+    description: `${service.summary} Serving Dubai & All Over UAE. Call 0527091100 or WhatsApp.`,
     path: `/services/${service.slug}`,
   });
 }

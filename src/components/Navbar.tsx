@@ -327,14 +327,6 @@ export function Navbar() {
               <span>{ui.nav.topHours}</span>
             </span>
             <a
-              href={SITE_INFO.secondaryPhoneHref}
-              onClick={closeNavigation}
-              className="hidden items-center gap-1.5 text-on-dark-muted transition-colors hover:text-gold md:inline-flex"
-            >
-              <Phone className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
-              <span>{SITE_INFO.secondaryPhoneDisplay}</span>
-            </a>
-            <a
               href={SITE_INFO.phoneHref}
               onClick={closeNavigation}
               className="inline-flex items-center gap-1.5 font-semibold text-white transition-colors hover:text-gold"
@@ -528,11 +520,11 @@ export function Navbar() {
             <a
               href={SITE_INFO.phoneHref}
               onClick={closeNavigation}
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md border border-border-warm bg-cream px-4 py-2.5 text-sm font-semibold text-ink"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md border border-[#18232E] bg-[#18232E] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-navy-deep"
             >
-              <Phone className="h-4 w-4 text-gold-hover" aria-hidden="true" />
+              <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
               <span>
-                {ui.nav.callLabel} {SITE_INFO.phoneDisplay}
+                {ui.nav.callLabel} {SITE_INFO.phoneLocal}
               </span>
             </a>
             <a

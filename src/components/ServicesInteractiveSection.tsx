@@ -187,10 +187,10 @@ export function ServicesInteractiveSection() {
               </a>
               <a
                 href={SITE_INFO.phoneHref}
-                className="inline-flex items-center gap-2 rounded-md border border-border-warm bg-cream px-4 py-3 text-sm font-semibold text-ink transition-colors hover:border-gold"
+                className="inline-flex items-center gap-2 rounded-md border border-[#18232E] bg-[#18232E] px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-navy-deep"
               >
-                <Phone className="h-4 w-4 text-gold-hover" aria-hidden="true" />
-                <span>{SITE_INFO.phoneDisplay}</span>
+                <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
+                <span>Call {SITE_INFO.phoneLocal}</span>
               </a>
               <button
                 type="button"
@@ -356,11 +356,11 @@ export function ServicesInteractiveSection() {
                     </a>
                     <a
                       href={SITE_INFO.phoneHref}
-                      title={`Call ${SITE_INFO.phoneDisplay}`}
-                      className="inline-flex items-center gap-1 rounded-md border border-border-warm bg-cream px-2.5 py-1.5 text-xs font-semibold text-ink transition-colors hover:border-gold"
+                      title={`Call ${SITE_INFO.phoneLocal}`}
+                      className="inline-flex items-center gap-1 rounded-md border border-[#18232E] bg-[#18232E] px-2.5 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-navy-deep"
                     >
-                      <Phone className="h-3 w-3 text-gold-hover" aria-hidden="true" />
-                      <span>{SITE_INFO.phoneLocal}</span>
+                      <Phone className="h-3 w-3 text-gold" aria-hidden="true" />
+                      <span>Call {SITE_INFO.phoneLocal}</span>
                     </a>
                     <button
                       type="button"

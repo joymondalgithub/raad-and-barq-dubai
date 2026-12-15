@@ -209,14 +209,14 @@ export function ProjectEstimator({ onApplyToForm }: ProjectEstimatorProps) {
               className="inline-flex items-center justify-center gap-2 rounded-md bg-[#169C46] px-4 py-2.5 text-xs font-bold text-white shadow-sm transition-colors hover:bg-[#127D38]"
             >
               <WhatsAppIcon className="h-4 w-4" />
-              <span>WhatsApp {SITE_INFO.phoneDisplay}</span>
+              <span>WhatsApp</span>
             </a>
             <a
               href={SITE_INFO.phoneHref}
-              className="inline-flex items-center justify-center gap-1.5 text-xs font-medium text-on-dark-muted hover:text-gold"
+              className="inline-flex items-center justify-center gap-1.5 rounded-md border border-white/20 bg-[#111922] px-3.5 py-2.5 text-xs font-semibold text-white transition-colors hover:border-gold"
             >
               <Phone className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
-              <span>Call {SITE_INFO.phoneLocal} / {SITE_INFO.secondaryPhoneLocal}</span>
+              <span>Call {SITE_INFO.phoneLocal}</span>
             </a>
           </div>
         </div>

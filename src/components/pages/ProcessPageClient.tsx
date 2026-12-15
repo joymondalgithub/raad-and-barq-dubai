@@ -131,10 +131,10 @@ export function ProcessPageClient() {
             </Link>
             <a
               href={SITE_INFO.phoneHref}
-              className="inline-flex items-center gap-2 rounded-md border border-white/25 px-5 py-3 text-sm font-semibold text-white hover:border-gold"
+              className="inline-flex items-center gap-2 rounded-md border border-white/25 bg-[#111922] px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-gold"
             >
               <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
-              <span>{SITE_INFO.phoneDisplay}</span>
+              <span>Call {SITE_INFO.phoneLocal}</span>
             </a>
           </div>
         </div>

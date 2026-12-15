@@ -118,18 +118,11 @@ export function ServicesPageClient() {
                   </a>
                   <a
                     href={SITE_INFO.phoneHref}
-                    title={`Call ${SITE_INFO.phoneDisplay}`}
-                    className="inline-flex items-center gap-1.5 rounded-md border border-border-warm bg-cream px-3.5 py-2.5 text-sm font-semibold text-ink transition-colors hover:border-gold"
+                    title={`Call ${SITE_INFO.phoneLocal}`}
+                    className="inline-flex items-center gap-1.5 rounded-md border border-[#18232E] bg-[#18232E] px-3.5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-navy-deep"
                   >
-                    <Phone className="h-4 w-4 text-gold-hover" aria-hidden="true" />
-                    <span>{SITE_INFO.phoneDisplay}</span>
-                  </a>
-                  <a
-                    href={SITE_INFO.secondaryPhoneHref}
-                    title={`Call ${SITE_INFO.secondaryPhoneDisplay}`}
-                    className="inline-flex items-center gap-1.5 rounded-md border border-border-warm bg-cream px-3.5 py-2.5 text-sm font-semibold text-ink-muted transition-colors hover:border-gold hover:text-ink"
-                  >
-                    <span>{SITE_INFO.secondaryPhoneLocal}</span>
+                    <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
+                    <span>Call {SITE_INFO.phoneLocal}</span>
                   </a>
                   <Link
                     href={`/services/${service.slug}`}
@@ -170,10 +163,10 @@ export function ServicesPageClient() {
             </Link>
             <a
               href={SITE_INFO.phoneHref}
-              className="inline-flex items-center gap-2 rounded-md border border-white/25 px-5 py-3 text-sm font-semibold text-white hover:border-gold"
+              className="inline-flex items-center gap-2 rounded-md border border-white/25 bg-[#111922] px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-gold"
             >
               <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
-              <span>{SITE_INFO.phoneDisplay}</span>
+              <span>Call {SITE_INFO.phoneLocal}</span>
             </a>
           </div>
         </div>

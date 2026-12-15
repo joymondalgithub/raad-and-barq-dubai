@@ -4,13 +4,15 @@ import { SITE_INFO } from "@/data/siteData";
 export const SITE_ORIGIN =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://raad-and-barq-technical-services-llc.com";
 
-export const HERO_OG_IMAGE_PATH =
-  "/images/Home page/WhatsApp Image 2026-12-14 at 11.58.10 PM.jpeg";
+export const SHARE_BASE_URL = "https://raad-and-barq.netlify.app";
+
+export const OG_PREVIEW_PATH = "/images/og-preview.png";
+
+export const OG_PREVIEW_URL = `${SHARE_BASE_URL}${OG_PREVIEW_PATH}`;
+
+export const OG_PREVIEW_ALT = "Raad & Barq Technical Services L.L.C Logo";
 
 export const HERO_OG_IMAGE_URL = `${SITE_ORIGIN}/images/Home%20page/WhatsApp%20Image%202026-12-14%20at%2011.58.10%20PM.jpeg`;
-
-export const HERO_OG_IMAGE_ALT =
-  "Uniformed Raad & Barq Technical Services L.L.C. technicians building custom timber partition and loft bed framing in Dubai";
 
 function clampDescription(text: string, maxLen = 158): string {
   const clean = text.replace(/\s+/g, " ").trim();
@@ -34,6 +36,8 @@ export function buildRouteMetadata({
   const resolvedDesc = clampDescription(description, 158);
   const resolvedOgTitle =
     absoluteTitle ?? `${title ?? SITE_INFO.shortName} | Raad & Barq`;
+  const resolvedOgUrl =
+    path === "/" ? SHARE_BASE_URL : `${SHARE_BASE_URL}${path}`;
 
   return {
     ...(absoluteTitle ? { title: { absolute: absoluteTitle } } : { title }),
@@ -43,15 +47,15 @@ export function buildRouteMetadata({
       type: "website",
       locale: "en_AE",
       siteName: SITE_INFO.name,
-      url: path,
+      url: resolvedOgUrl,
       title: resolvedOgTitle,
       description: resolvedDesc,
       images: [
         {
-          url: HERO_OG_IMAGE_PATH,
-          width: 2048,
-          height: 1152,
-          alt: HERO_OG_IMAGE_ALT,
+          url: OG_PREVIEW_URL,
+          width: 1200,
+          height: 630,
+          alt: OG_PREVIEW_ALT,
         },
       ],
     },
@@ -59,7 +63,7 @@ export function buildRouteMetadata({
       card: "summary_large_image",
       title: resolvedOgTitle,
       description: resolvedDesc,
-      images: [HERO_OG_IMAGE_PATH],
+      images: [OG_PREVIEW_URL],
     },
   };
 }

@@ -11,14 +11,12 @@ import {
   Play,
   X,
 } from "lucide-react";
-import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import {
   ALL_RECENT_ITEMS,
   EXTRA_RECENT_ITEMS,
   FEATURED_RECENT_ITEMS,
   type RecentMediaItem,
 } from "@/data/recentMedia";
-import { buildWhatsAppHref, SITE_INFO } from "@/data/siteData";
 import { SectionReveal } from "@/components/SectionReveal";
 
 export function RecentProjectsSection({
@@ -60,10 +58,7 @@ export function RecentProjectsSection({
 
   return (
     <div className="w-full">
-      <SectionReveal
-        direction="down"
-        className="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end"
-      >
+      <SectionReveal direction="down" className="mb-10">
         <div className="max-w-3xl">
           <span className="text-xs font-bold uppercase tracking-widest text-gold-hover">
             Verified Client Work Across Dubai &amp; UAE
@@ -75,16 +70,6 @@ export function RecentProjectsSection({
             Real on-site worksite photography and video from completed installations across Dubai and the UAE.
           </p>
         </div>
-
-        <a
-          href={buildWhatsAppHref()}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex shrink-0 items-center gap-2 rounded-md bg-[#169C46] px-5 py-2.5 text-sm font-semibold text-white shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#127D38]"
-        >
-          <WhatsAppIcon className="h-4 w-4" />
-          <span>WhatsApp {SITE_INFO.phoneDisplay}</span>
-        </a>
       </SectionReveal>
 
       {/* Balanced 3x3 Featured Grid -> 4x4 (16 items) clean symmetrical expanded grid with zero orphan cards */}

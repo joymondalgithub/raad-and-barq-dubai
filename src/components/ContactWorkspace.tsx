@@ -138,14 +138,14 @@ export function ContactWorkspace({ directContactSlot }: ContactWorkspaceProps) {
                   className="inline-flex items-center gap-1.5 rounded-md bg-[#169C46] px-3.5 py-2 text-xs font-semibold text-white shadow-2xs transition-colors hover:bg-[#127D38]"
                 >
                   <WhatsAppIcon className="h-3.5 w-3.5" />
-                  <span>Message WhatsApp</span>
+                  <span>WhatsApp</span>
                 </a>
                 <a
                   href={SITE_INFO.phoneHref}
                   className="inline-flex items-center gap-1.5 rounded-md bg-navy px-3.5 py-2 text-xs font-semibold text-white transition-colors hover:bg-navy-deep"
                 >
                   <Phone className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
-                  <span>{SITE_INFO.phoneDisplay}</span>
+                  <span>Call {SITE_INFO.phoneLocal}</span>
                 </a>
               </div>
             </div>

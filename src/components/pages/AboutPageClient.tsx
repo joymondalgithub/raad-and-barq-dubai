@@ -106,17 +106,7 @@ export function AboutPageClient() {
                   </dt>
                   <dd className="font-semibold text-navy">
                     <a href={SITE_INFO.phoneHref}>
-                      {SITE_INFO.phoneDisplay} ({SITE_INFO.phoneLocal})
-                    </a>
-                  </dd>
-                </div>
-                <div>
-                  <dt className="text-xs text-ink-muted">
-                    {ui.aboutPage.emailLabel}
-                  </dt>
-                  <dd className="font-semibold text-navy">
-                    <a href={SITE_INFO.secondaryPhoneHref}>
-                      {SITE_INFO.secondaryPhoneDisplay} ({SITE_INFO.secondaryPhoneLocal})
+                      {SITE_INFO.phoneDisplay}
                     </a>
                   </dd>
                 </div>
@@ -214,10 +204,10 @@ export function AboutPageClient() {
               </Link>
               <a
                 href={SITE_INFO.phoneHref}
-                className="inline-flex items-center justify-center gap-2 rounded-md border border-white/25 bg-white/10 px-5 py-3 text-sm font-semibold text-white hover:border-gold"
+                className="inline-flex items-center justify-center gap-2 rounded-md border border-white/25 bg-[#111922] px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-gold"
               >
                 <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
-                <span>{SITE_INFO.phoneDisplay}</span>
+                <span>Call {SITE_INFO.phoneLocal}</span>
               </a>
             </div>
           </div>

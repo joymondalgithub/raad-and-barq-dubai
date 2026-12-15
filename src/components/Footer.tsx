@@ -8,8 +8,7 @@ import {
   ArrowUpRight,
   Clock,
 } from "lucide-react";
-import { WhatsAppIcon } from "@/components/WhatsAppIcon";
-import { buildWhatsAppHref, SITE_INFO } from "@/data/siteData";
+import { SITE_INFO } from "@/data/siteData";
 import { getLocalizedSiteData } from "@/data/siteDataEs";
 import { getUiStrings } from "@/data/uiStrings";
 import { useLanguage } from "@/context/LanguageContext";
@@ -35,17 +34,6 @@ export function Footer() {
             <p className="text-sm leading-relaxed text-on-dark-muted">
               {ui.footer.summary}
             </p>
-            <a
-              href={buildWhatsAppHref(
-                `Hello ${SITE_INFO.name}, I would like to inquire about partitions, loft beds, or technical services in Dubai / UAE.`
-              )}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-md border border-[#25D366]/45 bg-[#25D366]/12 px-3 py-2 text-xs font-semibold text-[#5EE88E] transition-colors hover:bg-[#169C46] hover:text-white"
-            >
-              <WhatsAppIcon className="h-4 w-4 shrink-0" />
-              <span>WhatsApp: {SITE_INFO.phoneDisplay}</span>
-            </a>
           </div>
 
           {/* Column 2: Core Service Categories (All 22 Services) */}
@@ -154,13 +142,6 @@ export function Footer() {
                 <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
                 <span>{SITE_INFO.phoneDisplay}</span>
               </a>
-              <a
-                href={SITE_INFO.secondaryPhoneHref}
-                className="flex items-center gap-2 font-semibold text-white transition-colors hover:text-gold"
-              >
-                <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
-                <span>{SITE_INFO.secondaryPhoneDisplay}</span>
-              </a>
               <div className="flex items-start gap-2 text-xs text-on-dark-muted">
                 <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" aria-hidden="true" />
                 <span>{SITE_INFO.serviceCoverage}</span>
@@ -176,17 +157,6 @@ export function Footer() {
                   </p>
                 </div>
               </div>
-              <a
-                href={buildWhatsAppHref(
-                  `Hello ${SITE_INFO.name}, I would like to book a site visit or request an estimate in Dubai / UAE.`
-                )}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-md bg-[#169C46] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#127D38]"
-              >
-                <WhatsAppIcon className="h-4 w-4" />
-                <span>{ui.footer.scheduleBtn}</span>
-              </a>
             </div>
           </div>
         </div>

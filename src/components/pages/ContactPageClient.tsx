@@ -2,13 +2,13 @@
 
 import {
   Clock,
-  ExternalLink,
   Globe,
   MapPin,
   Phone,
   ShieldCheck,
   UserCheck,
 } from "lucide-react";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { SITE_INFO } from "@/data/siteData";
 import { getUiStrings } from "@/data/uiStrings";
 import { useLanguage } from "@/context/LanguageContext";
@@ -45,7 +45,7 @@ export function ContactPageClient() {
 
       <section className="border-b border-border-warm bg-surface">
         <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
             <a
               href={SITE_INFO.phoneHref}
               className="rounded-xl border border-border-warm bg-cream/50 p-4 transition-colors hover:border-gold"
@@ -59,22 +59,6 @@ export function ContactPageClient() {
               </p>
               <p className="mt-0.5 text-xs text-ink-muted">
                 {ui.contactPage.phoneSub}
-              </p>
-            </a>
-
-            <a
-              href={SITE_INFO.secondaryPhoneHref}
-              className="rounded-xl border border-border-warm bg-cream/50 p-4 transition-colors hover:border-gold"
-            >
-              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-gold-hover">
-                <Phone className="h-4 w-4" aria-hidden="true" />
-                <span>{ui.contactPage.emailsTitle}</span>
-              </div>
-              <p className="mt-1.5 font-heading text-xl font-bold text-ink">
-                {SITE_INFO.secondaryPhoneDisplay}
-              </p>
-              <p className="mt-0.5 text-xs text-ink-muted">
-                Local: {SITE_INFO.secondaryPhoneLocal}
               </p>
             </a>
 
@@ -163,24 +147,17 @@ export function ContactPageClient() {
                   href={SITE_INFO.whatsappDirectUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-md bg-navy px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-navy-deep"
+                  className="inline-flex items-center gap-2 rounded-md bg-[#169C46] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#127D38]"
                 >
-                  <span>WhatsApp {SITE_INFO.phoneDisplay}</span>
-                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
-                </a>
-                <a
-                  href={SITE_INFO.secondaryPhoneHref}
-                  className="inline-flex items-center gap-2 rounded-md border border-border-warm bg-white px-4 py-2.5 text-sm font-semibold text-ink transition-colors hover:border-gold"
-                >
-                  <Phone className="h-4 w-4 text-gold-hover" aria-hidden="true" />
-                  <span>{SITE_INFO.secondaryPhoneDisplay}</span>
+                  <WhatsAppIcon className="h-4 w-4" />
+                  <span>WhatsApp</span>
                 </a>
                 <a
                   href={SITE_INFO.phoneHref}
-                  className="inline-flex items-center gap-2 rounded-md bg-gold px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-gold-hover"
+                  className="inline-flex items-center gap-2 rounded-md border border-[#18232E] bg-[#18232E] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-navy-deep"
                 >
-                  <Phone className="h-4 w-4" aria-hidden="true" />
-                  <span>{SITE_INFO.phoneDisplay}</span>
+                  <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
+                  <span>Call {SITE_INFO.phoneLocal}</span>
                 </a>
               </div>
             </div>

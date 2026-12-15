@@ -49,14 +49,14 @@ export function ServicePartsBrowser() {
             className="inline-flex items-center gap-2 rounded-md bg-[#169C46] px-4 py-2.5 text-xs font-bold text-white transition-colors hover:bg-[#127D38] sm:text-sm"
           >
             <WhatsAppIcon className="h-4 w-4" />
-            <span>WhatsApp {SITE_INFO.phoneDisplay}</span>
+            <span>WhatsApp</span>
           </a>
           <a
-            href={SITE_INFO.secondaryPhoneHref}
-            className="inline-flex items-center gap-2 rounded-md border border-border-warm bg-cream px-4 py-2.5 text-xs font-semibold text-ink transition-colors hover:border-gold sm:text-sm"
+            href={SITE_INFO.phoneHref}
+            className="inline-flex items-center gap-2 rounded-md border border-[#18232E] bg-[#18232E] px-4 py-2.5 text-xs font-bold text-white transition-colors hover:bg-navy-deep sm:text-sm"
           >
-            <Phone className="h-4 w-4 text-gold-hover" aria-hidden="true" />
-            <span>{SITE_INFO.secondaryPhoneDisplay}</span>
+            <Phone className="h-4 w-4 text-gold" aria-hidden="true" />
+            <span>Call {SITE_INFO.phoneLocal}</span>
           </a>
         </div>
       </div>
@@ -208,18 +208,11 @@ export function ServicePartsBrowser() {
                       </a>
                       <a
                         href={SITE_INFO.phoneHref}
-                        title={`Call ${SITE_INFO.phoneDisplay}`}
-                        className="inline-flex items-center gap-1 rounded-md border border-border-warm bg-surface px-2.5 py-1.5 text-[11px] font-semibold text-ink transition-colors hover:border-gold hover:text-navy"
+                        title={`Call ${SITE_INFO.phoneLocal}`}
+                        className="inline-flex items-center gap-1 rounded-md border border-[#18232E] bg-[#18232E] px-2.5 py-1.5 text-[11px] font-semibold text-white transition-colors hover:bg-navy-deep"
                       >
-                        <Phone className="h-3 w-3 text-gold-hover" aria-hidden="true" />
-                        <span>{SITE_INFO.phoneLocal}</span>
-                      </a>
-                      <a
-                        href={SITE_INFO.secondaryPhoneHref}
-                        title={`Call ${SITE_INFO.secondaryPhoneDisplay}`}
-                        className="inline-flex items-center gap-1 rounded-md border border-border-warm bg-surface px-2.5 py-1.5 text-[11px] font-semibold text-ink-muted transition-colors hover:border-gold hover:text-navy"
-                      >
-                        <span>{SITE_INFO.secondaryPhoneLocal}</span>
+                        <Phone className="h-3 w-3 text-gold" aria-hidden="true" />
+                        <span>Call {SITE_INFO.phoneLocal}</span>
                       </a>
                     </div>
                   </div>
@@ -245,17 +238,10 @@ export function ServicePartsBrowser() {
               <div className="flex flex-wrap gap-2">
                 <a
                   href={SITE_INFO.phoneHref}
-                  className="inline-flex items-center gap-1.5 rounded-md bg-gold px-3.5 py-2 text-xs font-bold text-white transition-colors hover:bg-gold-hover"
-                >
-                  <Phone className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>Call {SITE_INFO.phoneDisplay}</span>
-                </a>
-                <a
-                  href={SITE_INFO.secondaryPhoneHref}
-                  className="inline-flex items-center gap-1.5 rounded-md border border-white/25 px-3.5 py-2 text-xs font-semibold text-white transition-colors hover:border-gold"
+                  className="inline-flex items-center gap-1.5 rounded-md border border-white/20 bg-[#111922] px-3.5 py-2 text-xs font-bold text-white transition-colors hover:border-gold"
                 >
                   <Phone className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
-                  <span>{SITE_INFO.secondaryPhoneDisplay}</span>
+                  <span>Call {SITE_INFO.phoneLocal}</span>
                 </a>
               </div>
             </div>
@@ -291,18 +277,11 @@ export function ServicePartsBrowser() {
                     </a>
                     <a
                       href={SITE_INFO.phoneHref}
-                      title={`Call ${SITE_INFO.phoneDisplay}`}
-                      className="inline-flex items-center gap-1 rounded border border-white/25 px-2 py-1.5 text-[11px] font-semibold text-white transition-colors hover:border-gold"
+                      title={`Call ${SITE_INFO.phoneLocal}`}
+                      className="inline-flex items-center gap-1 rounded border border-white/20 bg-[#111922] px-2.5 py-1.5 text-[11px] font-semibold text-white transition-colors hover:border-gold"
                     >
                       <Phone className="h-3 w-3 text-gold" aria-hidden="true" />
-                      <span>{SITE_INFO.phoneLocal}</span>
-                    </a>
-                    <a
-                      href={SITE_INFO.secondaryPhoneHref}
-                      title={`Call ${SITE_INFO.secondaryPhoneDisplay}`}
-                      className="inline-flex items-center gap-1 rounded border border-white/20 px-2 py-1.5 text-[11px] font-medium text-on-dark-muted transition-colors hover:border-gold hover:text-white"
-                    >
-                      <span>{SITE_INFO.secondaryPhoneLocal}</span>
+                      <span>Call {SITE_INFO.phoneLocal}</span>
                     </a>
                   </div>
                 </div>

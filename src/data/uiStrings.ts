@@ -24,7 +24,7 @@ const EN_STRINGS = {
     companyTitle: "Company & Areas",
     contactTitle: "Contact & Dispatch",
     leaderLabel: "Direct Phone & WhatsApp",
-    scheduleBtn: "WhatsApp for Free Quote",
+    scheduleBtn: "WhatsApp",
     rights: "All rights reserved.",
     viewMaps: "Dubai, UAE",
   },
@@ -33,8 +33,8 @@ const EN_STRINGS = {
       "Room Partitions, Loft Beds, Fit-Outs & Flat Maintenance Across Dubai & UAE.",
     heroSubtitle:
       "Damage-free partitions, custom loft beds, carpentry, doors, painting, wallpaper, AC, plumbing, water heaters, electrical, CCTV, and flat renovations across Dubai and all Emirates. Send photos or a short video on WhatsApp for a fast quote.",
-    heroPrimaryCta: "WhatsApp +971 52 709 1100",
-    heroCallCta: "Call 052 709 1100",
+    heroPrimaryCta: "WhatsApp",
+    heroCallCta: "Call 0527091100",
     showcaseEyebrow: "Technical Contracting",
     showcaseBtn: "View Recent Work",
     servicesEyebrow: "All Technical Services",
@@ -69,9 +69,9 @@ const EN_STRINGS = {
     faqAllLink: "Search Full FAQ",
     conciergeHeading: "Book Your Site Visit in Dubai or Anywhere in the UAE",
     conciergeSubheading:
-      "Message us on WhatsApp at +971 52 709 1100, call +971 54 762 0168, or send your project requirements below.",
-    directPhoneLabel: "Primary WhatsApp & Phone",
-    emailsLabel: "Secondary Phone",
+      "Message us on WhatsApp, call 0527091100, or send your project requirements below.",
+    directPhoneLabel: "Phone & WhatsApp",
+    emailsLabel: "Service Hours",
     hqTitle: "Dubai & UAE Coverage",
     hoursTitle: "Working Hours",
     viewMapsListing: "Dubai & All Over UAE",
@@ -111,7 +111,7 @@ const EN_STRINGS = {
     baHeading: "Verified Before & After Transformations",
     ctaTitle: "Need Similar Work in Your Flat or Office?",
     ctaBody:
-      "Call or WhatsApp +971 52 709 1100 or call +971 54 762 0168 for a fast site visit anywhere in Dubai & UAE.",
+      "WhatsApp or call 0527091100 for a fast site visit anywhere in Dubai & UAE.",
   },
   beforeAfter: {
     showBefore: "Show Before",
@@ -134,7 +134,7 @@ const EN_STRINGS = {
     durationLabel: "Typical Turnaround:",
     useInForm: "Send Scope in Quote Form",
     disclaimer:
-      "Every project is quoted after a quick site measurement or WhatsApp photo review — message or call +971 52 709 1100.",
+      "Every project is quoted after a quick site measurement or WhatsApp photo review — message or call 0527091100.",
     scales: {
       compact: {
         label: "Single Room / Repair",
@@ -167,7 +167,7 @@ const EN_STRINGS = {
   form: {
     heading: "Fast Quote & Site Visit Request",
     subheading:
-      "Complete 3 quick steps or WhatsApp +971 52 709 1100 for an immediate response.",
+      "Complete 3 quick steps or call 0527091100 for an immediate response.",
     step1: "1. Service & Emirate",
     step2: "2. Timeline & Scope",
     step3: "3. Your Contact",
@@ -215,7 +215,7 @@ const EN_STRINGS = {
     typicalRange: "Pricing:",
     scopeTitle: "Included Services & Deliverables",
     exploreDetails: "Explore Details",
-    requestEstimate: "WhatsApp / Free Quote",
+    requestEstimate: "WhatsApp",
     bottomTitle: "Need Multiple Services in One Visit?",
     bottomBody:
       "Combine room partitions, sliding doors, AC ducting, electrical sockets, painting, and shower fixing with one coordinated team.",
@@ -248,7 +248,7 @@ const EN_STRINGS = {
     heroSubtitle:
       "Raad & Barq Technical Services L.L.C provides specialized partition making, loft beds, doors, painting, AC, electrical, plumbing, CCTV, and flat renovation across all Emirates.",
     execLabel: "Raad & Barq Technical Services L.L.C",
-    execNote: "Dubai & All Over UAE • +971 52 709 1100 • +971 54 762 0168",
+    execNote: "Dubai & All Over UAE • 0527091100",
     whoEyebrow: "Who We Are",
     whoHeading:
       "UAE Partition Specialists & Multi-Trade Contracting Under One Roof",
@@ -259,8 +259,8 @@ const EN_STRINGS = {
     cardTitle: "Verified Business & Dispatch",
     licenseLabel: "Registered Company",
     leaderLabel: "Core Specialty",
-    phoneLabel: "Primary WhatsApp & Phone",
-    emailLabel: "Secondary Dispatch Line",
+    phoneLabel: "WhatsApp & Phone",
+    emailLabel: "Service Hours",
     officeLabel: "Service Coverage",
     hoursLabel: "Working Hours",
     standardsEyebrow: "Why Choose Us",
@@ -284,7 +284,7 @@ const EN_STRINGS = {
       {
         title: "Fast WhatsApp Quotes & All-Emirate Reach",
         description:
-          "Send room photos or short walkthrough videos to WhatsApp +971 52 709 1100 or call +971 54 762 0168 for rapid scheduling across Dubai, Sharjah, Abu Dhabi, Ajman & UAE.",
+          "Send room photos or short walkthrough videos via WhatsApp or call 0527091100 for rapid scheduling across Dubai, Sharjah, Abu Dhabi, Ajman & UAE.",
       },
     ],
     bilingualHeading:
@@ -292,10 +292,10 @@ const EN_STRINGS = {
     bilingualBody:
       "Speak directly with our technical team for fast quotes, same-day maintenance dispatch, or scheduled flat renovations anywhere in the UAE.",
     bilingualBullets: [
-      "Primary WhatsApp & Call: +971 52 709 1100",
-      "Secondary Dispatch Line: +971 54 762 0168",
+      "Call & WhatsApp: 0527091100",
+      "Coverage: Dubai & All Over UAE",
     ],
-    scheduleBtn: "WhatsApp / Request Quote",
+    scheduleBtn: "Request a Quote",
   },
   processPage: {
     heroTitle: "Our 4-Step Execution Process Across Dubai & UAE",
@@ -307,7 +307,7 @@ const EN_STRINGS = {
     faqSubtitle:
       "Answers about no-drilling partitions, loft beds, partition removal, AC ducting, flat painting, and UAE coverage.",
     ctaHeading: "Ready to Book Your Site Visit?",
-    bookBtn: "WhatsApp / Request Quote",
+    bookBtn: "Request a Quote",
   },
   serviceAreasPage: {
     heroTitle: "Dubai & All Over UAE Service Coverage",
@@ -323,16 +323,16 @@ const EN_STRINGS = {
     bottomEyebrow: "All Over UAE",
     bottomHeading: "Need Work Anywhere in the UAE?",
     bottomBody:
-      "WhatsApp or call +971 52 709 1100 or call +971 54 762 0168 to schedule our team at your location.",
+      "WhatsApp or call 0527091100 to schedule our team at your location.",
     checkAddressBtn: "Send Location on Quote Form",
   },
   contactPage: {
     heroTitle: "Contact Raad & Barq Technical Services L.L.C",
     heroSubtitle:
       "Partition Maker and Loft Bed Type Contractor — Dubai & All Over UAE. Call or WhatsApp for fast quotes and site visits.",
-    phoneTitle: "WhatsApp & Primary Phone",
-    phoneSub: "052 709 1100 • Direct WhatsApp & Calls",
-    emailsTitle: "Secondary Phone",
+    phoneTitle: "WhatsApp & Direct Phone",
+    phoneSub: "0527091100 • Direct WhatsApp & Calls",
+    emailsTitle: "Working Hours",
     leaderTitle: "Company & Specialty",
     hoursTitle: "Working Hours",
     mapsEyebrow: "Service Coverage Area",
@@ -344,7 +344,7 @@ const EN_STRINGS = {
     allCategory: "All",
     noResultsTitle: "No matching questions found.",
     noResultsBody:
-      "Try clearing your search or WhatsApp/call us directly at +971 52 709 1100.",
+      "Try clearing your search or contact us directly at 0527091100.",
     categoryMap: {
       "Partitions & Loft Beds": "Partitions & Loft Beds",
       "Maintenance & MEP": "Maintenance & MEP",
