@@ -1,8 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SERVICES } from "@/data/siteData";
-
-const SITE_ORIGIN =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3003";
+import { SITE_ORIGIN } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [

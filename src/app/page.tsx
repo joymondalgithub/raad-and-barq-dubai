@@ -17,9 +17,10 @@ const faqJsonLd = {
 };
 
 export const metadata: Metadata = buildRouteMetadata({
-  absoluteTitle: "Partitions, Loft Beds & Maintenance Dubai & UAE | RAAD & BARQ",
+  absoluteTitle:
+    "Raad & Barq Technical Services L.L.C | Partitions, Loft Beds & Maintenance — Dubai & All Over UAE",
   description:
-    "Room partitions without drilling, custom loft beds, carpentry, doors, painting, AC, plumbing & CCTV across Dubai & UAE. WhatsApp +971 52 709 1100.",
+    "Partitions, loft beds, carpentry, fit-outs, AC, plumbing, electrical, painting & flat maintenance across Dubai & UAE. Call +971 52 709 1100 / 054 762 0168.",
   path: "/",
 });
 

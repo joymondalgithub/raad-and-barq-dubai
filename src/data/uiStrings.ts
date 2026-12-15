@@ -362,7 +362,7 @@ const EN_STRINGS = {
   } as Record<"All" | ProjectCategory, string>,
 };
 
-export const UI_STRINGS = {
+const UI_STRINGS = {
   en: EN_STRINGS,
   es: EN_STRINGS,
 } as const;

@@ -7,7 +7,7 @@ import { Footer } from "@/components/Footer";
 import { MobileStickyBar } from "@/components/MobileStickyBar";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { WhatsAppWidget } from "@/components/WhatsAppWidget";
-import { ALL_22_SERVICES, SITE_INFO } from "@/data/siteData";
+import { ALL_22_SERVICES, BRAND_LOGO, SITE_INFO } from "@/data/siteData";
 import {
   HERO_OG_IMAGE_ALT,
   HERO_OG_IMAGE_PATH,
@@ -34,23 +34,31 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "./",
   },
+  icons: {
+    icon: [
+      { url: BRAND_LOGO.src, type: "image/png" },
+      { url: "/icon.png", type: "image/png", sizes: "512x512" },
+    ],
+    shortcut: [{ url: BRAND_LOGO.src, type: "image/png" }],
+    apple: [{ url: BRAND_LOGO.src, type: "image/png" }],
+  },
   robots: {
     index: true,
     follow: true,
   },
   title: {
-    default: `${SITE_INFO.name} | Partitions, Loft Beds & Maintenance Dubai & UAE`,
-    template: "%s | RAAD & BARQ",
+    default: `${SITE_INFO.name} | Partitions, Loft Beds & Maintenance — Dubai & All Over UAE`,
+    template: "%s | Raad & Barq",
   },
   description:
-    "Room partitions without drilling, custom loft beds, carpentry, doors, painting, AC, plumbing & CCTV across Dubai & UAE. WhatsApp +971 52 709 1100.",
+    "Partitions, loft beds, carpentry, fit-outs, AC, plumbing, electrical, painting & flat maintenance across Dubai & UAE. Call +971 52 709 1100 / 054 762 0168.",
   openGraph: {
     type: "website",
     locale: "en_AE",
     siteName: SITE_INFO.name,
-    title: `${SITE_INFO.name} | Partitions, Loft Beds & Fit-Outs Dubai & UAE`,
+    title: `${SITE_INFO.name} | Partitions, Loft Beds & Maintenance — Dubai & All Over UAE`,
     description:
-      "Room partitions without drilling, loft beds, carpentry, doors, painting, AC, plumbing & CCTV across Dubai & UAE. WhatsApp +971 52 709 1100.",
+      "Partitions, loft beds, carpentry, fit-outs, AC, plumbing, electrical, painting & flat maintenance across Dubai & UAE. Call +971 52 709 1100 / 054 762 0168.",
     images: [
       {
         url: HERO_OG_IMAGE_PATH,
@@ -64,7 +72,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${SITE_INFO.name} | Dubai & All Over UAE`,
     description:
-      "No-drill room partitions, loft beds, carpentry, painting, MEP, CCTV & flat maintenance across UAE. WhatsApp +971 52 709 1100.",
+      "No-drill room partitions, loft beds, carpentry, painting, AC, plumbing & CCTV across Dubai & UAE. Call +971 52 709 1100 / 054 762 0168.",
     images: [HERO_OG_IMAGE_PATH],
   },
 };
@@ -74,8 +82,10 @@ const jsonLd = {
   "@type": ["HomeAndConstructionBusiness", "LocalBusiness"],
   "@id": `${SITE_ORIGIN}/#business`,
   name: SITE_INFO.name,
+  alternateName: "RAAD & BARQ",
   url: SITE_ORIGIN,
   sameAs: [SITE_INFO.whatsappDirectUrl],
+  logo: `${SITE_ORIGIN}${BRAND_LOGO.src}`,
   image: HERO_OG_IMAGE_URL,
   telephone: SITE_INFO.phoneSchema,
   description:
@@ -136,7 +146,11 @@ const jsonLd = {
   },
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html
       lang="en"

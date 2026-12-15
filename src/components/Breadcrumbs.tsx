@@ -4,9 +4,7 @@ import Link from "next/link";
 import { ChevronRight, Home } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { getUiStrings } from "@/data/uiStrings";
-
-const SITE_ORIGIN =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3003";
+import { SITE_ORIGIN } from "@/lib/seo";
 
 export interface BreadcrumbItem {
   label: string;

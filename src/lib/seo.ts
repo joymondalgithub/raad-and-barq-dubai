@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SITE_INFO } from "@/data/siteData";
 
 export const SITE_ORIGIN =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3003";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://raad-and-barq-technical-services-llc.com";
 
 export const HERO_OG_IMAGE_PATH =
   "/images/Home page/WhatsApp Image 2026-12-14 at 11.58.10 PM.jpeg";
@@ -12,7 +12,7 @@ export const HERO_OG_IMAGE_URL = `${SITE_ORIGIN}/images/Home%20page/WhatsApp%20I
 export const HERO_OG_IMAGE_ALT =
   "Uniformed Raad & Barq Technical Services L.L.C. technicians building custom timber partition and loft bed framing in Dubai";
 
-export function clampDescription(text: string, maxLen = 158): string {
+function clampDescription(text: string, maxLen = 158): string {
   const clean = text.replace(/\s+/g, " ").trim();
   if (clean.length <= maxLen) return clean;
   const sliced = clean.slice(0, maxLen - 1);
@@ -33,7 +33,7 @@ export function buildRouteMetadata({
 }): Metadata {
   const resolvedDesc = clampDescription(description, 158);
   const resolvedOgTitle =
-    absoluteTitle ?? `${title ?? SITE_INFO.name} | RAAD & BARQ`;
+    absoluteTitle ?? `${title ?? SITE_INFO.shortName} | Raad & Barq`;
 
   return {
     ...(absoluteTitle ? { title: { absolute: absoluteTitle } } : { title }),

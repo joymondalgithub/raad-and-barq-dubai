@@ -5,7 +5,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   Phone,
-  ShieldCheck,
   Menu,
   X,
   ChevronDown,
@@ -157,6 +156,8 @@ export function Navbar() {
       } => item.el !== null
     );
 
+    let cachedHeaderHeight = headerRef.current?.offsetHeight ?? 112;
+
     const computeActiveSection = () => {
       if (cachedElements.length === 0) {
         cachedElements = SCROLL_SPY_SECTIONS.map((item) => ({
@@ -188,9 +189,8 @@ export function Navbar() {
         return;
       }
 
-      const headerHeight = headerRef.current?.offsetHeight ?? 112;
       const activationY =
-        headerHeight + Math.min(130, Math.round(viewportHeight * 0.2));
+        cachedHeaderHeight + Math.min(130, Math.round(viewportHeight * 0.2));
 
       let activeId = cachedElements[0].id;
       for (const item of cachedElements) {
@@ -207,31 +207,39 @@ export function Navbar() {
       setSpySectionId((prev) => (prev === activeId ? prev : activeId));
     };
 
-    let throttleTimer: number | null = null;
-    const onScrollOrResize = () => {
-      if (throttleTimer !== null) return;
-      throttleTimer = window.setTimeout(() => {
-        throttleTimer = null;
+    let rafId = 0;
+    const onScroll = () => {
+      if (rafId !== 0) return;
+      rafId = window.requestAnimationFrame(() => {
+        rafId = 0;
         computeActiveSection();
-      }, 50);
+      });
+    };
+
+    const onResize = () => {
+      cachedHeaderHeight = headerRef.current?.offsetHeight ?? 112;
+      onScroll();
     };
 
     computeActiveSection();
-    const settleTimer = window.setTimeout(computeActiveSection, 120);
+    const settleTimer = window.setTimeout(() => {
+      cachedHeaderHeight = headerRef.current?.offsetHeight ?? 112;
+      computeActiveSection();
+    }, 120);
 
-    window.addEventListener("scroll", onScrollOrResize, { passive: true });
+    window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("scrollend", computeActiveSection, {
       passive: true,
     });
-    window.addEventListener("resize", onScrollOrResize, { passive: true });
+    window.addEventListener("resize", onResize, { passive: true });
     window.addEventListener("hashchange", computeActiveSection);
 
     return () => {
-      if (throttleTimer !== null) window.clearTimeout(throttleTimer);
+      if (rafId !== 0) window.cancelAnimationFrame(rafId);
       window.clearTimeout(settleTimer);
-      window.removeEventListener("scroll", onScrollOrResize);
+      window.removeEventListener("scroll", onScroll);
       window.removeEventListener("scrollend", computeActiveSection);
-      window.removeEventListener("resize", onScrollOrResize);
+      window.removeEventListener("resize", onResize);
       window.removeEventListener("hashchange", computeActiveSection);
     };
   }, [pathname]);
@@ -294,17 +302,17 @@ export function Navbar() {
       ref={headerRef}
       className={`sticky top-0 z-40 w-full border-b border-border-warm transition-[background-color,box-shadow] duration-200 ${
         isScrolled
-          ? "bg-surface/[0.98] shadow-md md:backdrop-blur-xs"
+          ? "bg-surface/[0.98] shadow-md"
           : "bg-surface shadow-none"
       }`}
     >
       {/* Top Credential & Contact Strip */}
-      <div className="hero-enter-header border-b border-[#B89B67]/45 bg-navy text-on-dark">
+      <div className="border-b border-[#B89B67]/45 bg-navy text-on-dark">
         <div className="mx-auto flex max-w-[82rem] flex-wrap items-center justify-between gap-2 px-4 py-1.5 text-xs sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-            <span className="inline-flex items-center gap-1.5 font-semibold text-gold">
-              <ShieldCheck className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              {SITE_INFO.taglineShort}
+            <span className="inline-flex items-center gap-2 font-semibold text-gold">
+              <BrandLogo placement="topbar" />
+              <span>{SITE_INFO.taglineShort}</span>
             </span>
             <span className="hidden text-on-dark-muted sm:inline">|</span>
             <span className="inline-flex items-center gap-1.5 text-on-dark-muted">
@@ -339,14 +347,14 @@ export function Navbar() {
       </div>
 
       {/* Primary Navigation Bar */}
-      <div className="hero-enter-header mx-auto flex max-w-[82rem] items-center justify-between gap-4 px-4 py-2.5 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-[82rem] items-center justify-between gap-4 px-4 py-2 sm:px-6 lg:px-8">
         <Link
           href="/"
           aria-label={SITE_INFO.name}
-          className="group flex shrink-0 items-center focus:outline-none"
+          className="group flex shrink-0 select-none items-center focus:outline-none"
           onClick={(event) => handleAnchorClick(event, "home")}
         >
-          <BrandLogo variant="light" />
+          <BrandLogo placement="header" />
         </Link>
 
         {/* Desktop Nav */}
@@ -474,7 +482,7 @@ export function Navbar() {
       {mobileOpen && (
         <div className="max-h-[calc(100vh-110px)] overflow-y-auto border-t border-border-warm bg-surface px-4 pb-6 pt-4 lg:hidden">
           <div className="mb-3 flex items-center justify-between border-b border-border-warm pb-3">
-            <BrandLogo variant="light" compact={true} />
+            <BrandLogo placement="drawer" />
             <span className="text-xs font-bold text-gold-hover">
               {SITE_INFO.licenseBadge}
             </span>

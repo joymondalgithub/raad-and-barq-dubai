@@ -1,9 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { HardHat } from "lucide-react";
 import Image from "next/image";
-import type { ManagedImage } from "@/data/siteData";
+import { BRAND_LOGO, type ManagedImage } from "@/data/siteData";
 
 interface ManagedMediaImageProps {
   image: ManagedImage;
@@ -36,10 +35,15 @@ export function ManagedMediaImage({
           aria-label={fallbackTitle}
           className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-navy via-[#34495a] to-[#b89b67] p-5 text-center text-white"
         >
-          <HardHat className="h-10 w-10 text-gold" aria-hidden="true" />
-          <span className="rounded-full border border-white/30 bg-navy/40 px-3 py-1 text-xs font-bold uppercase tracking-[0.14em] text-white">
-            Raad &amp; Barq Tech
-          </span>
+          <Image
+            src={BRAND_LOGO.darkSrc}
+            alt={BRAND_LOGO.alt}
+            width={BRAND_LOGO.width}
+            height={BRAND_LOGO.height}
+            unoptimized
+            draggable={false}
+            className="h-14 w-auto shrink-0 select-none object-contain"
+          />
           <strong className="max-w-sm text-sm font-semibold leading-snug sm:text-base">
             {fallbackTitle}
           </strong>

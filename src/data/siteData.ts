@@ -105,7 +105,7 @@ export interface ServiceAreaItem {
   image: ManagedImage;
 }
 
-export const ADDRESS = {
+const ADDRESS = {
   street: "Dubai",
   city: "Dubai",
   state: "UAE",
@@ -119,7 +119,7 @@ export const ADDRESS = {
     "https://maps.google.com/maps?q=25.2048,55.2708&t=&z=12&ie=UTF8&iwloc=&output=embed",
 } as const;
 
-export const HOURS = {
+const HOURS = {
   weekdaysLabel: "Saturday – Thursday",
   weekdaysHours: "8:00 AM – 8:00 PM",
   weekendLabel: "Friday & Urgent Calls",
@@ -127,8 +127,16 @@ export const HOURS = {
   summary: "Sat–Thu: 8:00 AM – 8:00 PM • Dubai & All Over UAE",
 } as const;
 
-export const GOOGLE_RATING = {
+const GOOGLE_RATING = {
   label: "Dubai & All Over UAE",
+} as const;
+
+export const BRAND_LOGO = {
+  src: "/images/logo/raad-and-barq-logo.png",
+  darkSrc: "/images/logo/raad-and-barq-logo-dark.png",
+  width: 976,
+  height: 531,
+  alt: "Raad & Barq Technical Services L.L.C Logo",
 } as const;
 
 export const SITE_INFO = {
@@ -137,7 +145,7 @@ export const SITE_INFO = {
   monogram: "R&B",
   taglineShort: "Partition Maker & Loft Bed Type Contractor",
   subtitle: "Partition Maker and Loft Bed Type Contractor | Dubai & All Over UAE",
-  logoUrl: "",
+  logoUrl: BRAND_LOGO.src,
   leaderName: "Raad & Barq Technical Services L.L.C",
   leaderTitle: "Partition Maker & Loft Bed Type Contractor",
   phoneDisplay: "+971 52 709 1100",
@@ -150,7 +158,7 @@ export const SITE_INFO = {
   secondaryPhoneHref: "tel:+971547620168",
   whatsappNumber: "971527091100",
   whatsappDirectUrl: "https://wa.me/971527091100",
-  websiteUrl: "https://wa.me/971527091100",
+  websiteUrl: "https://raad-and-barq-technical-services-llc.com",
   licenseNumber: "L.L.C",
   licenseBadge: "Dubai & All Over UAE",
   caLicenseFull: "Partition Maker & Loft Bed Type Contractor — Dubai & All Over UAE",

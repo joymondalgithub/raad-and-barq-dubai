@@ -27,8 +27,8 @@ export function Footer() {
           {/* Column 1: Brand & Positioning */}
           <div className="space-y-4">
             <div>
-              <BrandLogo variant="dark" />
-              <p className="mt-2.5 text-xs font-semibold uppercase tracking-wider text-gold">
+              <BrandLogo placement="footer" />
+              <p className="mt-3 text-xs font-semibold uppercase tracking-wider text-gold">
                 {SITE_INFO.subtitle}
               </p>
             </div>

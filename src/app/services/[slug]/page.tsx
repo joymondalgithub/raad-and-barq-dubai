@@ -7,7 +7,7 @@ import {
   type ServiceSlug,
 } from "@/data/siteData";
 import { ServiceDetailClient } from "@/components/pages/ServiceDetailClient";
-import { buildRouteMetadata } from "@/lib/seo";
+import { buildRouteMetadata, SITE_ORIGIN } from "@/lib/seo";
 
 export function generateStaticParams() {
   return SERVICES.map((service) => ({
@@ -54,19 +54,18 @@ export default async function ServiceDetailPage({
     notFound();
   }
 
-  const siteOrigin = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3003";
   const serviceJsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
     name: service.title,
     description: service.description,
-    url: `${siteOrigin}/services/${service.slug}`,
+    url: `${SITE_ORIGIN}/services/${service.slug}`,
     serviceType: service.title,
     provider: {
       "@type": "HomeAndConstructionBusiness",
       name: SITE_INFO.name,
       telephone: SITE_INFO.phoneSchema,
-      url: siteOrigin,
+      url: SITE_ORIGIN,
     },
     areaServed: [
       { "@type": "City", name: "Dubai" },
