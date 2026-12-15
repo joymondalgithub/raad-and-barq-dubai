@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="rb-icon-hex" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17304F"/>
+      <stop offset="100%" stop-color="#0B192C"/>
+    </linearGradient>
+    <linearGradient id="rb-icon-loft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECD17D"/>
+      <stop offset="100%" stop-color="#BA9237"/>
+    </linearGradient>
+  </defs>
+  <polygon points="50,5 90,27.5 90,72.5 50,95 10,72.5 10,27.5" fill="url(#rb-icon-hex)"/>
+  <polygon points="50,20 77,35 50,50 23,35" fill="url(#rb-icon-loft)"/>
+  <polygon points="23,38.5 48,52.5 48,80 23,66" fill="#FFFFFF"/>
+  <polygon points="31.5,52.5 40.5,57.5 40.5,75.8 31.5,70.8" fill="#102136"/>
+  <polygon points="52,52.5 77,38.5 77,66 52,80" fill="#1D3554"/>
+  <polygon points="52,52.5 77,38.5 77,44.2 52,58.2" fill="#D8B35C"/>
+  <polygon points="52,66.5 77,52.5 77,57.2 52,71.2" fill="#D8B35C" opacity="0.88"/>
+</svg>
